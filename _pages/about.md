@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.wichita.edu'>Wichita State University</a>. JB 217, 1845 Fairmount St., Wichita, KS 67260.
+subtitle: <a href='https://www.wichita.edu'>Wichita State University</a>. JB 221, 1845 Fairmount St., Wichita, KS 67260.
 
 profile:
   align: right

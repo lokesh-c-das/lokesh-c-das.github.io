@@ -34,5 +34,6 @@ nav_order: 7
   - IEEE International Conference on Intelligent Transportation Systems (ITSC): 2024, 2025
   - IEEE Symposium Series on Computational Intelligence (SSCI): 2022
   - IEEE Congress on Evolutionary Computation (ECE): 2022
-  - IEEE Intelligent Vehicles Symposium (IV): 2026
+  - IEEE Intelligent Vehicles Symposium (IV): 2026, 2027
   - The Conference on Robot Learning (CoRL): 2026
+  - The International Conference on Networking, Architecture, and Storage (NSA): 2026
