@@ -477,14 +477,17 @@ ninja.data = [{
           section: "News",},{id: "news-one-paper-was-submitted-to-acm-computing-surveys",
           title: 'One paper was submitted to ACM Computing Surveys',
           description: "",
-          section: "News",},{id: "news-our-proposal-was-funded-by-the-regional-institute-on-aging-ria",
-          title: 'Our proposal was funded by the Regional Institute on Aging (RIA)',
-          description: "",
           section: "News",},{id: "news-i-was-invited-to-be-a-guest-editor-for-the-special-issue-on-sustainable-and-smart-transportation-systems-electrification-alternative-fuels-and-green-mobility",
           title: 'I was invited to be a guest editor for the special issue on...',
           description: "",
+          section: "News",},{id: "news-our-proposal-was-funded-by-the-regional-institute-on-aging-ria",
+          title: 'Our proposal was funded by the Regional Institute on Aging (RIA)',
+          description: "",
           section: "News",},{id: "news-our-paper-was-accepted-at-ieee-globecom-2026",
           title: 'Our paper was accepted at IEEE GLOBECOM 2026.',
+          description: "",
+          section: "News",},{id: "news-our-paper-was-accepted-at-the-ieee-consumer-communications-amp-amp-networking-conference-ccnc-27",
+          title: 'Our paper was accepted at the IEEE Consumer Communications &amp;amp;amp; Networking Conference (CCNC’27)....',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
@@ -551,6 +554,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://www.linkedin.com/in/ldas", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/Lokesh-Das/", "_blank");
         },
       },{
         id: 'social-scholar',
