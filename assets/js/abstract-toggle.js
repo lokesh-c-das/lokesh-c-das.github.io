@@ -1,0 +1,1 @@
+document.addEventListener("click",t=>{const e=t.target.closest(".publication-abstract-toggle");if(!e)return;const r=document.getElementById(e.getAttribute("aria-controls"));if(!r)return;const n="true"!==e.getAttribute("aria-expanded");e.setAttribute("aria-expanded",String(n)),e.querySelector(".abstract-toggle-label").textContent=n?"Less":"More",r.hidden=!n});
