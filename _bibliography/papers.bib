@@ -139,9 +139,7 @@ keywords = {Deep neural network, Cotton production, Machine learning, Cotton sup
 preview={cotton-yield.png},
 }
 @article{ibork2025zmergemultiagentreinforcementlearning,
-  abstract={Z-Merge uses roadside-unit information about merging zones alongside vehicle observations in a multi-agent reinforcement learning controller. The approach coordinates merging decisions and vehicle spacing through a hybrid discrete and continuous action space using parameterized Q-learning. Experiments combining SUMO and MOSAIC evaluate improvements in merging success, traffic efficiency, and driving safety.},
-  abstract_kind={summary},
-  abstract_source={https://arxiv.org/abs/2511.14910},
+  abstract={Ramp merging is a critical and challenging task for autonomous vehicles (AVs), particularly in mixed traffic environments with human-driven vehicles (HVs). Existing approaches typically rely on either lane-changing or inter-vehicle gap creation strategies based solely on local or neighboring information, often leading to suboptimal performance in terms of safety and traffic efficiency. In this paper, we present a V2X (vehicle-to-everything communication)-assisted Multiagent Reinforcement Learning (MARL) framework for on-ramp merging that effectively coordinates the complex interplay between lane-changing and inter-vehicle gap adaptation strategies by utilizing zone-specific global information available from a roadside unit (RSU). The merging control problem is formulated as a Multiagent Partially Observable Markov Decision Process (MA-POMDP), where agents leverage both local and global observations through V2X communication. To support both discrete and continuous control decisions, we design a hybrid action space and adopt a parameterized deep Q-learning approach. Extensive simulations, integrating the SUMO traffic simulator and the MOSAIC V2X simulator, demonstrate that our framework significantly improves merging success rate, traffic efficiency, and road safety across diverse traffic scenarios.},
 bibtex_show={true},
   html = {https://arxiv.org/abs/2511.14910},
 title = {Z-Merge: Multi-Agent Reinforcement Learning for On-Ramp Merging with Zone-Specific V2X Traffic Information},
@@ -158,9 +156,7 @@ preview={Z-merge.png},
 }
 
 @article{nguyen2026RL4AV,
-  abstract={This survey examines how different reinforcement learning paradigms relate to autonomous-driving tasks and the design choices involved in applying them.},
-  abstract_kind={overview},
-  abstract_source={https://doi.org/10.36227/techrxiv.177273700.07234611/v1},
+  abstract={Reinforcement Learning (RL) has emerged as a promising paradigm for autonomous driving (AD) thanks to its ability to learn policies through dynamic interactions with complex driving environments. Recent advancements in RL-based AD have progressed beyond standalone RL algorithms toward a diverse set of extended and hybrid learning paradigms, tailored to specific design choices across driving tasks. However, existing surveys have yet to categorize and analyze how these paradigms shape design decisions and performance trade-offs across the AD stack. In this survey, we address this gap by providing a systematic understanding of the most recent developments in autonomous driving, scrutinizing through the dual lenses of driving tasks and learning paradigms. We establish an explicit mapping between paradigm shifts, architectural components, and algorithmic solutions designed to overcome the shortcomings of conventional RL-based autonomous driving. Through an in-depth review of works predominantly published between 2023-2025, we analyze how major paradigms address the key limitations of classical deep RL, discuss open challenges as new hybrid paradigms arise, and motivate the RL-based AD outlook. Beyond synthesizing the emerging trend, this paper identifies recurring design patterns, paradigm-specific evaluation practices, and underexplored directions, offering a structured reference for researchers, practitioners, and new entrants to the field.},
 bibtex_show={true},
   html = {https://doi.org/10.36227/techrxiv.177273700.07234611/v1},
 abbr={CSUR},
@@ -178,8 +174,7 @@ preview={ACM-Survey.png},
 }
 
 @inproceedings{2026-2,
-  abstract={This work investigates associating vehicle identity with fingerprints of onboard camera sensors to support authentication in vehicle-to-vehicle communication.},
-  abstract_kind={overview},
+  abstract={ Securing Vehicle-to-Vehicle (V2V) communication is critical for autonomous vehicle (AV) safety, yet conventional digital authentication fails to verify physical presence of AVs in highly dynamic environments. Prior physical-layer solutions address this but rely on direct line-of-sight (LoS), making them impractical in complex traffic dynamics. We propose LiTFA (LoS-independent Two-Factor Authentication), a novel cyber-physical protocol that binds a vehicle's digital identity to its physical presence without LoS constraints. LiTFA achieves this by integrating asymmetric cryptography, Photo Response Non-Uniformity (PRNU) camera sensor fingerprinting, and Trusted Execution Environment (TEE) hardware attestation. Security analysis confirms LiTFA successfully mitigates Man-in-the-Middle (MitM), Sybil, and replay attacks. Empirical evaluation using commercial automotive cameras demonstrates a 96.5% True Acceptance Rate and a 0.066% False Acceptance Rate (τ = 60). Furthermore, LiTFA significantly reduces authentication latency compared to LoS-based alternatives, offering a secure, high-speed, and highly practical authentication mechanism for future autonomous networks.},
   bibtex_show={true},
   abbr={GLOBECOM},
 
@@ -195,9 +190,7 @@ preview={ACM-Survey.png},
 }
 
 @inproceedings{2026-10-01,
-  abstract={LiDARBridge addresses the gap between simulated and real LiDAR point clouds through distance-dependent sensor-noise modeling and prototype alignment for transfer of 3D object detectors.},
-  abstract_kind={overview},
-  abstract_source={https://rimon107.github.io/assets/pdf/nahid_cv.pdf},
+  abstract={Training LiDAR-based 3D object detectors requires large amounts of annotated real-world data, making data collection and labeling a major bottleneck. Although synthetic data provide an attractive alternative, sim-to-real adaptation remains challenging due to the domain gap between simulated and real LiDAR measurements. Existing approaches reduce this gap through measurement-level sensor augmentation and feature-level domain alignment. However, heuristic sensor perturbations often fail to capture the range-dependent characteristics of real LiDAR measurements; and manually designed feature alignment strategies cannot fully model the intrinsic geometric diversity of object features. In this paper, we propose LiDARBridge, a sim-to-real adaptation framework that addresses both sensor-level and feature-level domain discrepancies. We first perform an empirical analysis of real LiDAR measurements and show that measurement uncertainty increases systematically with sensing range. Based on this observation, we introduce a range-dependent LiDAR noise model that more accurately reproduces the statistical properties of real-world measurements. We further develop a data-driven prototype alignment module that learns representative object prototypes directly from real features, eliminating the need for hand-crafted sector partitioning. Extensive experiments on the nuScenes benchmark demonstrate that the proposed framework consistently improves both mean Average Precision (mAP) and nuScenes Detection Score (NDS) over state-of-the-art methods under a low-label training setting.},
   bibtex_show={true},
   abbr={CCNC},
 
@@ -213,9 +206,7 @@ preview={ACM-Survey.png},
 }
 
   @inproceedings{2026-11-24,
-  abstract={DriveAnswer evaluates visually grounded reasoning and the ability to abstain when evidence is insufficient in driving scenes. Its benchmark contains 20,151 questions spanning seven reasoning families, including matched examples with stronger and weaker evidence. The strongest baseline achieved 21.55% under the matched-pair joint criterion, compared with 63.29% for an adapted Gemma-4-12B model.},
-  abstract_kind={summary},
-  abstract_source={https://arxiv.org/abs/2611.32964},
+  abstract={Reliable driving VLMs must do more than answer correctly or localize relevant scene actors: they must determine whether the available visual evidence is sufficient to support an answer. Existing evaluations largely treat grounding and answerability as separate measurements, making it difficult to distinguish well-supported predictions from those localized to relevant but insufficient evidence. We introduce DriveAnswer, a benchmark of 20,151 questions across seven reasoning families, that operationalizes this distinction using matched strong- and weak-evidence configurations. Each pair preserves the underlying scene fact and semantic answer while changing whether the observations support answering, making abstention the appropriate response under weak evidence. On the six-family evaluation, the strongest zero-shot baseline reaches 67.31% strong-evidence accuracy, yet only 21.55% of matched questions satisfy both answer-abstain behavior and complete grounding. With controlled adaptation, Gemma-4-12B reaches 63.29% on this joint capability, nearly tripling its zero-shot performance. Qwen3-VL-8B exhibits the same broad improvement in evidence-sensitive answering and grounding. These results show that semantic correctness, evidence sufficiency, and grounding are distinct capabilities that should be evaluated jointly.},
   bibtex_show={true},
   abbr={DMLR},
 
@@ -231,9 +222,7 @@ preview={ACM-Survey.png},
   doi={10.48550/arXiv.2611.32964}}
 
 @inproceedings{2026-11-13,
-  abstract={PALCAS uses federated multi-agent reinforcement learning to prioritize lane changes based on the urgency of reaching a vehicle’s destination. Its reward design encourages safe mandatory and discretionary lane changes, while a parameterized deep Q-network handles lateral and longitudinal control. SUMO and MOSAIC experiments evaluate traffic flow, safety, comfort, destination arrival, and merging success.},
-  abstract_kind={summary},
-  abstract_source={https://arxiv.org/abs/2604.27118},
+  abstract={We present a priority-aware intelligent lane change advisory system based on multi-agent federated reinforcement learning, namely PALCAS, for autonomous vehicles (AVs). While existing lane-change approaches typically focus on single-agent systems or centralized multi-agent systems, we introduce a federated reinforcement learning-based multi-agent lane change system prioritizing lane changing based on vehicle destination urgency. PALCAS incorporates a novel priority-aware safe lane-change reward function to enable judicious lane-change decisions in both mandatory and discretionary scenarios. PALCAS leverages the parameterized deep Q-network (PDQN) algorithm to facilitate effective cooperation among agents, enabling both lateral and longitudinal motion controls of AVs. Extensive simulations conducted using the SUMO traffic simulator and Mosaic V2X communication framework demonstrate that PALCAS significantly improves traffic efficiency, driving safety, comfort, destination arrival rates, and merging success rates compared to baseline methods.},
   bibtex_show={true},
   abbr={T-ITS},
 
@@ -249,8 +238,7 @@ preview={ACM-Survey.png},
   doi={10.48550/arXiv.2604.27118}}
 
   @inproceedings{2026-9-10,
-  abstract={This work concerns automated analysis of drone-captured images for inspecting power lines.},
-  abstract_kind={overview},
+  abstract={Power line inspection is important for keeping the electrical grid safe and working properly. Traditional methods using human workers are expensive, time-consuming, and can be dangerous, especially when inspecting high or hard-to-reach areas. This project explores the use of drones equipped with sensors and cameras to measure power line sag and improve monitoring of power lines. Power line sag depends on factors such as tension in the wire, the distance between poles, and different conditions, which all affects how safely the lines operate. Our project uses drones to collect real-time aerial images of transmission towers, conductors, and insulators, which are analyzed using a YOLOv8 object detection model to identify defects such as damaged insulators and structural issues. The model was trained using the publicly available TTPLA dataset and evaluated using the propriety real-world inspection data provided by Evergy. Model performance on the training data, which constitute of a small fraction of the available data, was assessed using quantitative metrics including precision, recall, and mean Average Precision (mAP), demonstrating the effectiveness of the approach in detecting power line components and defects. From the initial findings, we conjecture that this also helps improve dynamic line rating by allowing better use of power lines based on real-time conditions. Overall, this project demonstrates the potential of how drones and machine learning can be used to make power line inspection easier and improve the performance of the electrical grid.},
   bibtex_show={true},
   abbr={WSU},
 
