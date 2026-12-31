@@ -1,29 +1,37 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Teaching interest includes Deep Learning, Reinforcement Learning,...
+title: Teaching
+description: Courses in deep learning, data science, programming, and computer science.
 nav: true
-nav_order: 6
+nav_order: 4
 ---
 
-**Wichita State University (August 2024 - Present)**
+## Wichita State University
 
-- CS 510. Programming Language Concepts (Spring: 2026, <span style="color:blue">Fall: 2026</span>), <span style="text-style: italic;">Level:</span> Undergraduate
-- CS 896. Capstone Project in Data Science (Spring: 2026, <span style="color:blue">Fall: 2026</span>), <span style="text-style: italic;">Level:</span> Graduate (MS)
-- CS989BD. Deep Learning (Fall: 2024,2025 Spring: 2025): <span style="text-style: italic;">Level:</span> Graduate (MS & Ph.D.)
+<p class="section-date">August 2024 – present</p>
 
----
+| Course                                        | Level                   | Semesters                         |
+| :-------------------------------------------- | :---------------------- | :-------------------------------- |
+| **CS 510** — Programming Language Concepts    | Undergraduate           | Spring 2026, Fall 2026            |
+| **CS 896** — Capstone Project in Data Science | Graduate (M.S.)         | Spring 2026, Fall 2026            |
+| **CS 989BD** — Deep Learning                  | Graduate (M.S. & Ph.D.) | Fall 2024, Spring 2025, Fall 2025 |
 
-**University of Memphis (August 2019 - July 2024)**
+## University of Memphis
 
-- COMP 4/6272 - System Administration and UNIX Programming (Fall 2023) (Instructor)
-- COMP 7212 - Operating/Distributed Systems (Spring 2024) (Teaching Assistant)
-- COMP 1900 - Introduction to Programming (Python) -Lab (Spring 2023) (Teaching Assistant)
-- COMP 3825 - Networking and Information Assurance (Fall 2022) (Teaching Assistant)
-- COMP 7/847 - Adv. Topic in Machine Learning (Fall 2022) (Teaching Assistant)
-- COMP 7745 - Machine Learning (Spring 2022, Summer 2022) (Teaching Assistant)
-- COMP 2150 - Data Structures and OOP (Summer 2022) (Teaching Assistant)
-- COMP 7012 - Foundation of Software Engineering (Spring 2022) (Teaching Assistant)
-- COMP 4/6151 - Introduction to Data Science (Fall 2021) (Teaching Assistant)
-- COMP 7130 - Information Retrieval and Web Search(Fall 2021) (Teaching Assistant)
+<p class="section-date">August 2019 – July 2024</p>
+
+| Course                                                      | Role               | Semester             |
+| :---------------------------------------------------------- | :----------------- | :------------------- |
+| COMP 4/6272 — System Administration and UNIX Programming    | Instructor         | Fall 2023            |
+| COMP 7212 — Operating/Distributed Systems                   | Teaching Assistant | Spring 2024          |
+| COMP 1900 — Introduction to Programming (Python) Lab        | Teaching Assistant | Spring 2023          |
+| COMP 3825 — Networking and Information Assurance            | Teaching Assistant | Fall 2022            |
+| COMP 7/847 — Advanced Topics in Machine Learning            | Teaching Assistant | Fall 2022            |
+| COMP 7745 — Machine Learning                                | Teaching Assistant | Spring & Summer 2022 |
+| COMP 2150 — Data Structures and Object-Oriented Programming | Teaching Assistant | Summer 2022          |
+| COMP 7012 — Foundations of Software Engineering             | Teaching Assistant | Spring 2022          |
+| COMP 4/6151 — Introduction to Data Science                  | Teaching Assistant | Fall 2021            |
+| COMP 7130 — Information Retrieval and Web Search            | Teaching Assistant | Fall 2021            |
+
+For course-related inquiries, contact [lokesh.das@wichita.edu](mailto:lokesh.das@wichita.edu).

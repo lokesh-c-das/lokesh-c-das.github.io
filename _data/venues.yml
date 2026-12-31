@@ -1,9 +1,30 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+ICML:
+  color: "#315979"
+  url: https://icml.cc/
+ICRA:
+  color: "#315979"
+  url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
+IROS:
+  color: "#315979"
+  url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros
+ITSC:
+  color: "#315979"
+  url: https://ieee-itss.org/
+IWCMC:
+  color: "#315979"
+  url: https://iwcmc.org/
+CSUR:
+  color: "#315979"
+  url: https://dl.acm.org/journal/csur
+GLOBECOM:
+  color: "#315979"
+  url: https://www.ieee.org/
+CCNC:
+  color: "#315979"
+  url: https://ccnc.ieee.org/
+DMLR:
+  color: "#315979"
+  url: https://data.mlr.press/
+T-ITS:
+  color: "#315979"
+  url: https://ieee-itss.org/pub/t-its/

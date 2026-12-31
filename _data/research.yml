@@ -1,0 +1,71 @@
+- title: Safe autonomous driving
+  image: saint-acc.png
+  image_alt: SAINT-ACC research illustration
+  summary: Safety-aware reinforcement learning and intelligent adaptive cruise control for autonomous vehicles, including traffic-aware lane changes and highway merging.
+  publications:
+    - name: SAINT-ACC
+      search: saint-acc
+      venue: International Conference on Machine Learning (ICML)
+      year: 2021
+    - name: D-ACC
+      search: d-acc
+      venue: IEEE International Conference on Robotics and Automation (ICRA)
+      year: 2021
+    - name: MATRICS
+      search: matrics
+      venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+      year: 2025
+
+- title: Cooperative mobility and V2X
+  image: Z-merge.png
+  image_alt: Z-Merge cooperative merging research diagram
+  summary: Multi-agent learning, federated reinforcement learning and vehicle-to-everything communication for cooperative traffic management and lane-change decisions.
+  publications:
+    - name: RLPG
+      search: rlpg
+      venue: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+      year: 2023
+    - name: Z-Merge
+      search: z-merge
+      venue: ICC
+      year: 2025
+      status: Under review
+      status_type: review
+    - name: PALCAS
+      search: palcas
+      venue: Transactions on Intelligent Transportation Systems (T-ITS)
+      year: 2026
+      status: Under review
+      status_type: review
+
+- title: Perception and embodied AI
+  image: LiDARBridge.png
+  image_alt: LiDARBridge perception research diagram
+  summary: Computer vision, sensor fusion and simulation-to-real transfer for autonomous vehicles, including investigating reliability of vision-language models.
+  publications:
+    - name: LiDARBridge
+      search: lidarbridge
+      venue: IEEE Consumer Communications & Networking Conference (CCNC)
+      year: 2027
+      status: Accepted 2026
+      status_type: accepted
+    - name: DriveAnswer
+      search: benchmarking evidence sufficiency
+      venue: Journal of Data-centric Machine Learning Research (DMLR)
+      year: 2026
+      status: Under review
+      status_type: review
+
+- title: Trustworthy connected systems
+  image: restrain.png
+  image_alt: RESTRAIN secure IoT framework illustration
+  summary: Secure connected and autonomous vehicles, Internet of Things environments, and reinforcement learning for reliable cyber-physical systems.
+  publications:
+    - name: RESTRAIN
+      search: restrain
+      venue: International Wireless Communications and Mobile Computing (IWCMC)
+      year: 2025
+    - name: Secure V2V communication
+      search: binding vehicle identity
+      venue: IEEE Global Communications Conference (GLOBECOM)
+      year: 2026

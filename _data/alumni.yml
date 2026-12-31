@@ -1,0 +1,16 @@
+# Add one entry per alumnus. Replace [] with a YAML list when adding profiles.
+# Only name is required; omit other fields if unavailable.
+# Example structure (uncomment and fill with verified information):
+# - name: "Full name"
+#   initials: "FN"
+#   degree: "Ph.D. in Computer Science"
+#   graduation_year: 2026
+#   current_position: "Job title and organization"
+#   research: "Research interests or thesis topic"
+#   website: "https://example.com/profile"
+#   photo: "/assets/img/alumni/photo.jpg"
+ - name: "Dylan Celli"
+   degree: "MS in Computer Science"
+   graduation_year: 2026
+   current_position: 
+   research: 

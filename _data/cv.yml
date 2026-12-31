@@ -1,97 +1,91 @@
-- title: General Information
-  type: map
-  contents:
-    - name: Full Name
-      value: Albert Einstein
-    - name: Date of Birth
-      value: 14th March 1879
-    - name: Languages
-      value: English, German
-
-- title: Education
-  type: time_table
-  contents:
-    - title: PhD
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1905
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Federal teaching diploma
-      institution: Eidgenössische Technische Hochschule, Zurich, Switzerland
-      year: 1900
-      description:
-        - Description 1.
-        - Description 2.
-
-- title: Experience
-  type: time_table
-  contents:
-    - title: Professor of Theoretical Physics
-      institution: Institute for Advanced Study, Princeton University
-      year: 1933 - 1955
-      description:
-        - Description 1.
-        - Description 2.
-        - title: Description 3.
-          contents:
-            - Sub-description 1.
-            - Sub-description 2.
-    - title: Visiting Professor
-      institution: California Institute of Technology, Pasadena, California, US
-      year: 1933
-      description:
-        - Description 1.
-        - Description 2.
-
-    - title: Director
-      institution: Kaiser Wilhelm Institute for Physics, Berlin, Germany.
-      year: 1917-1933
-
-    - title: Professor of Theoretical Physics
-      institution: Karl-Ferdinand University, Prague, Czechoslovakia
-      year: 1911 - 1917
-      description:
-
-    - title: Associate Professor of Theoretical Physics
-      institution: University of Zurich, Zurich, Switzerland
-      year: 1909 - 1911
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/alshedivat/al-folio">al-folio</a>
-      year: 2015-now
-      description: A beautiful, simple, clean, and responsive Jekyll theme for academics.
-
-- title: Honors and Awards
-  type: time_table
-  contents:
-    - year: 1921
-      items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
-
-- title: Academic Interests
-  type: nested_list
-  contents:
-    - title: Topic 1.
-      items:
-        - Description 1.
-        - Description 2.
-    - title: Topic 2.
-      items:
-        - Description 1.
-        - Description 2.
-
-- title: Other Interests
-  type: list
-  contents:
-    - <u>Hobbies:</u> Hobby 1, Hobby 2, etc.
+cv:
+  name: Lokesh Das
+  label: Assistant Professor of Computer Science
+  email: lokesh.das@wichita.edu
+  location: Wichita, Kansas, USA
+  website: https://lokesh-c-das.github.io
+  summary: Assistant Professor in the School of Computing at Wichita State University
+    and director of the AIMS Lab. Research in intelligent transportation, connected
+    and autonomous vehicles, reinforcement learning and trustworthy AI.
+  social_networks:
+    - network: GitHub
+      username: lokesh-c-das
+    - network: LinkedIn
+      username: ldas
+  sections:
+    Education:
+      - institution: University of Memphis
+        area: Computer Science
+        studyType: Ph.D.
+        location: Memphis, TN
+        highlights:
+          - "Advisor: Dr. Myounggyu Won."
+          - "Dissertation: A Machine Learning-Driven Approach for Next-Generation Traffic
+            Control System for Autonomous Vehicles."
+        date: "2024"
+      - institution: University of Memphis
+        area: Computer Science
+        studyType: M.S.
+        date: "2022"
+      - institution: University of Dhaka
+        area: Computer Science and Engineering
+        studyType: B.Sc.
+        location: Dhaka, Bangladesh
+    Experience:
+      - company: Wichita State University, School of Computing
+        position: Assistant Professor
+        start_date: 2024-08
+        end_date: present
+        location: Wichita, KS
+        highlights:
+          - Director, Artificial Intelligence, Mobility and Safety Research Lab.
+      - company: University of Memphis, Computational Intelligence Laboratory
+        position: Research Assistant
+        highlights:
+          - Summers 2022 and 2023.
+      - company: Samsung R&D Institute Bangladesh Ltd.
+        position: Software Engineer
+        start_date: 2017-03
+        end_date: 2018-04
+        location: Dhaka, Bangladesh
+      - company: BJIT Limited
+        position: Software Engineer
+        start_date: 2015-08
+        end_date: 2016-07
+        location: Dhaka, Bangladesh
+      - company: Agrani Bank PLC
+        position: Senior Officer, Information and Communication Technology Division
+        location: Bangladesh
+    Research Support:
+      - label: Regional Institute on Aging (RIA) (2026-06)
+        details: Funded research proposal.
+      - label: Kansas NSF EPSCoR (2025-12)
+        details: Funded research proposal; Co-PI.
+      - label: FARE Mutual Mentoring Grant, Wichita State University (2025-05)
+        details: Funded research proposal; Co-PI.
+    Honors and Awards:
+      - date: 2019–2021
+        title: Carnegie R1 Doctoral Fellowship, University of Memphis
+      - date: "2023"
+        title: Graduate Student Association Travel Grant
+      - date: "2023"
+        title: College of Arts and Science Travel Grant
+      - date: "2023"
+        title: IROS Travel Grant
+    Academic Interests:
+      - name: Research areas
+        keywords:
+          - Intelligent transportation systems
+          - Connected and autonomous vehicles
+          - V2X communication
+          - Reinforcement learning
+          - Deep learning
+          - Computer vision
+          - Cybersecurity
+          - Internet of Things
+  address:
+    street: 221 Jabara Hall, 1845 Fairmount St.
+    city: Wichita
+    region: KS
+    postalCode: "67260"
+    countryCode: US

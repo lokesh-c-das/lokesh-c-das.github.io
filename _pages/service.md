@@ -1,13 +1,13 @@
 ---
 layout: page
 permalink: /service/
-title: service
-description:
+title: Service
+description: Editorial activities, peer review and professional experience.
 nav: true
-nav_order: 7
+nav_order: 6
 ---
 
-**Professional Experiences**
+## Professional experience
 
 - **Assistant Professor, School of Computing at Wichita State University [August 2024 - Present]**
 - Research Assistant, The Computational Intelligence Laboratory, University of Memphis [Summer 2022, 2023]
@@ -16,18 +16,18 @@ nav_order: 7
 
 ---
 
-**Editor/Guest Editor/Committee Member**
+## Editorial service
 
 - **_Guest Editor:_**
-  - Special Issue: [Sustainable and Smart Transportation Systems: Electrification, Alternative Fuels, and Green Mobility](https://www.mdpi.com/journal/sustainability/special_issues/E3B240ENDJ), Sustainbility
+  - Special Issue: [Sustainable and Smart Transportation Systems: Electrification, Alternative Fuels, and Green Mobility](https://www.mdpi.com/journal/sustainability/special_issues/E3B240ENDJ), Sustainability
 
-**Journal/Conference Reviewer**
+## Peer review
 
 - **_Journals:_**
 
   - IEEE Robotics and Automation Letters (RA-L): 2022 - Present
   - Engineering Applications of Artificial Intelligence (EAAI): 2025 - Present
-  - IEEE Transaction on Robotics: 2025 - Present
+  - IEEE Transactions on Robotics: 2025 - Present
 
 - **_Conferences:_**
   - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS): 2024, 2025, 2026

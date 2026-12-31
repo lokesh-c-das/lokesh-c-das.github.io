@@ -34,25 +34,16 @@ layout: default
         {% endif %}
         {% if page.profile.more_info %}
           <div class="more-info">{{ page.profile.more_info }}</div>
-          <div class="more-info">
-            <!-- Social -->
-            {% if page.social %}
-              <div class="social">
-                <div class="contact-icons">{% include social.liquid %}</div>
-
-                <!-- div class="contact-note">{{ site.contact_note }}</div -->
-              </div>
-            {% endif %}
-          </div>
         {% endif %}
       </div>
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -75,17 +66,21 @@ layout: default
 
     <!-- Social -->
     {% if page.social %}
-      <!--
-        div class="social">
-          <div class="contact-icons">{% include social.liquid %}</div>
+      <div class="social">
+        {% unless site.enable_navbar_social %}
+          <div class="contact-icons">{% social_links %}</div>
+        {% endunless %}
 
-          <div class="contact-note">{{ site.contact_note }}</div>
-        </div
-      -->
+        <div class="contact-note">{{ site.contact_note }}</div>
+      </div>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
-      {% include newsletter.liquid center=true %}
+      {% if site.plugins contains 'al_newsletter' %}
+        {% include plugins/al_newsletter_form_center_margin.liquid %}
+      {% else %}
+        {% include newsletter.liquid center=true %}
+      {% endif %}
     {% endif %}
   </article>
 </div>
